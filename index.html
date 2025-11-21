@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Food Details-->
+    <section id="details-card" class="d-flex justify-content-center pt-5">
+        
+    </section>
+
+    <!-- Search -->
+    <section class="d-flex justify-content-center gap-2 py-5">
+        <input id="search-field" class="w-50 rounded px-3 border" type="text" placeholder="Find your favorite food">
+        <button id="search-button" onclick="handleSearch()"
+            class="px-3 py-2 bg-danger border border-0 rounded text-white fw-semibold">Search</button>
+    </section>
+
+    <!-- Foods -->
+    <section class="p-5">
+        <div id="display-cards" class="d-flex flex-wrap gap-3 mx-auto">
+            
+        </div>
+    </section>
+
+    <!-- Not Found -->
+     <section>
+        <div id="is-found" class="d-none">
+            <h1 class="text-danger text-center">Not Found Anything</h1>
+        </div>
+     </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
